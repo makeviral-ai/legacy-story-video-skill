@@ -1,0 +1,24 @@
+{
+  "name": "legacy-story-video",
+  "version": "1.0.0",
+  "description": "Turn a real life, family or founder story into a short 3D animated film where the characters talk in lip-synced voices and the film ends on real photos, with the MakeViral MCP.",
+  "author": {
+    "name": "MakeViral",
+    "url": "https://makeviral.ai"
+  },
+  "homepage": "https://makeviral.ai/tools/ai-legacy-story-generator",
+  "repository": "https://github.com/makeviral-ai/legacy-story-video-skill",
+  "license": "MIT",
+  "keywords": [
+    "legacy-story",
+    "founder-story",
+    "life-story",
+    "3d-animation",
+    "video",
+    "ai-video",
+    "tiktok",
+    "reels",
+    "makeviral",
+    "mcp"
+  ]
+}

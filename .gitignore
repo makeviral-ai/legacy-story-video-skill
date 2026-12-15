@@ -1,0 +1,17 @@
+# Work folders the skills create (when run inside this repo)
+/makeviral-*/
+# Media and test output
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.aiff
+*.srt
+*.ass
+test-output/
+# Python and OS files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
